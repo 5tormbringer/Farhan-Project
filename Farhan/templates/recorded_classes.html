@@ -1,0 +1,5 @@
+<h2>Recorded Classes</h2>
+{% for video in videos %}
+  <p><a href="{{ video.url }}">{{ video.title }}</a></p>
+{% endfor %}
+<a href="/dashboard">Back</a>
